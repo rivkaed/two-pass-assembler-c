@@ -1,0 +1,8 @@
+*.o
+*.am
+*.ob
+*.ent
+*.ext
+assembler
+run
+.vscode/
